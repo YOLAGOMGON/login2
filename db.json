@@ -1,0 +1,21 @@
+{
+  "_comment": "Base de datos simulada para json-server.",
+  "users": [
+    {
+      "_comment": "Usuario administrador por defecto.",
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@crudtask.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "_comment": "Usuario normal de ejemplo.",
+      "id": 2,
+      "name": "Juan",
+      "email": "juan@crudtask.com",
+      "password": "juan123",
+      "role": "user"
+    }
+  ]
+}

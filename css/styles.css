@@ -1,0 +1,137 @@
+/* Variables globales de color y tema */
+:root {
+  --primary: #1f6fff;
+  --primary-dark: #1a5ed6;
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --info: #3b82f6;
+}
+
+/* Estilos base */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Enlaces sin subrayado */
+a {
+  text-decoration: none;
+}
+
+/* Contenedores de vistas (SPA) */
+.view {
+  display: none;
+}
+
+.view.active {
+  display: block;
+}
+
+/* Layout principal */
+.app {
+  min-height: 100vh;
+  display: flex;
+}
+
+/* Barra lateral */
+.sidebar {
+  width: 240px;
+  background: var(--card);
+  border-right: 1px solid var(--border);
+  padding: 24px 20px;
+}
+
+/* Marca */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+/* Icono de la marca */
+.brand-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  
+  position: relative;
+}
+
+/* Decoracion del icono de marca */
+.brand-icon::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 24px;
+  
+  border-radius: 6px;
+  left: 50%;
+  top: 8px;
+  transform: translateX(-50%);
+}
+
+/* Contenedor principal */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Zona de contenido */
+.content {
+  padding: 24px;
+}
+
+/* Variantes de botones */
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+/* Layout del login/registro */
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-card {
+  max-width: 420px;
+  width: 100%;
+  padding: 28px;
+}
+
+/* Titulos */
+.auth-title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Subtitulos */
+.auth-subtitle {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Inputs */
+.form-control,
+.form-select {
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  padding: 10px 14px;
+}
+
